@@ -1,0 +1,199 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #404040;
+    color: #fff;
+    font-family: Inter, Arial, sans-serif;
+}
+
+/* Шапка */
+
+header {
+    background: #000;
+    width: 100%;
+}
+
+.head {
+    max-width: 1440px;
+    margin: auto;
+    padding: 16px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Логотип */
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.logo i {
+    width: 50px;
+    height: 40px;
+    background: #ff8500;
+    clip-path: polygon(50% 0, 100% 100%, 50% 72%, 0 100%);
+}
+
+/* Заголовок */
+
+.head h1 {
+    flex: 1;
+    text-align: center;
+    font-size: 28px;
+    color: #ffe0e0;
+    
+}
+
+/* Кнопка */
+
+.btn-v {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 45px;
+    padding: 0 23px;
+    border-radius: 8px;
+    background: #ff8500;
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .2s;
+    flex-shrink: 0;
+}
+
+.btn-v:hover {
+    background: #ffa033;
+}
+
+/* Основная часть */
+
+.documents {
+    width: 90%;
+    max-width: 1200px;
+    margin: 45px auto;
+}
+
+.intro {
+    margin-bottom: 30px;
+}
+
+.intro h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Документы */
+
+.document {
+    background: #000;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 18px;
+}
+
+.document h2 {
+    color: #ff8500;
+    font-size: 21px;
+    margin: 0 0 15px;
+}
+
+.document p {
+    color: #ddd;
+    font-size: 15px;
+    line-height: 1.75;
+    margin: 0 0 12px;
+}
+
+.document p:last-child {
+    margin-bottom: 0;
+}
+
+/* Подвал */
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 24px 15px;
+    color: #ccc;
+}
+
+/* Планшеты */
+
+@media (max-width: 768px) {
+    .documents {
+        width: 92%;
+        margin: 35px auto;
+    }
+
+    .head {
+        padding: 14px 4%;
+    }
+
+    .head h1 {
+        font-size: 23px;
+    }
+
+    .document {
+        padding: 23px;
+    }
+}
+
+/* Телефоны */
+
+@media (max-width: 480px) {
+    .head {
+        gap: 10px;
+    }
+
+    .head h1 {
+        font-size: 19px;
+    }
+
+    .btn-v {
+        min-height: 39px;
+        padding: 0 13px;
+        font-size: 13px;
+    }
+
+    .documents {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .intro h2 {
+        font-size: 20px;
+    }
+
+    .document {
+        padding: 19px 16px;
+        border-radius: 9px;
+        margin-bottom: 14px;
+    }
+
+    .document h2 {
+        font-size: 18px;
+    }
+
+    .document p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+}

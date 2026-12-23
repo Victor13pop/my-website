@@ -1,0 +1,496 @@
+:root {
+    --o: #ff8500;
+    --k: #000;
+    --bg: #404040;
+    --f: #1c1c1c;
+    --line: #555
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: #fff;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 14px
+}
+
+a {
+    text-decoration: none;
+    color: inherit
+}
+
+h1,
+h2,
+h3,
+h4 {
+    margin: 0;
+    font-weight: 700
+}
+
+.wrap {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-left: 16px;
+    padding-right: 16px
+}
+
+header,
+footer {
+    background: var(--k)
+}
+
+.head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 14px;
+    padding-bottom: 14px
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40px;
+    font-size: 11px;
+    font-weight: 700
+}
+
+.logo i {
+    width: 29px;
+    height: 26px;
+    background: var(--o);
+    clip-path: polygon(50% 0, 100% 100%, 50% 72%, 0 100%)
+}
+
+h1 {
+    order: 3;
+    width: 100%;
+    font-size: 26px;
+    color: #ffe0e0
+}
+
+.btn-v {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 23px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--o);
+    color: #000;
+    font-weight: 600
+}
+
+.btn-v:hover {
+    background: #ffa033;
+    color: #000
+}
+
+.login {
+    min-width: 96px;
+    min-height: 44px
+}
+
+main.wrap {
+    padding-top: 24px;
+    padding-bottom: 40px
+}
+
+nav {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    margin-bottom: 24px
+}
+
+nav a {
+    grid-column: span 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    border-radius: 30px;
+    background: var(--o);
+    color: #000;
+    font-weight: 600
+}
+
+nav a:nth-child(n+4) {
+    grid-column: span 3
+}
+
+nav a:hover {
+    background: #ffa033
+}
+
+.panel {
+    display: flex;
+    flex-direction: column;
+    background: var(--k);
+    border-radius: 12px;
+    margin-bottom: 24px
+}
+
+.panel form {
+    padding: 20px
+}
+
+.track {
+    border-bottom: 1px solid var(--line)
+}
+
+.panel h2 {
+    font-size: 20px;
+    margin-bottom: 16px
+}
+
+.field {
+    width: 100%;
+    height: 48px;
+    padding: 0 15px;
+    background: var(--f);
+    color: #fff;
+    border: 1px solid var(--line);
+    border-radius: 8px
+}
+
+.field::placeholder {
+    color: #fff
+}
+
+.code {
+    position: relative
+}
+
+.code button {
+    position: absolute;
+    right: 4px;
+    top: 4px;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--o);
+    color: #000;
+    font-size: 22px;
+    line-height: 1
+}
+
+.hint {
+    display: inline-block;
+    margin-top: 14px;
+    color: var(--o);
+    font-weight: 600
+}
+
+.route {
+    display: grid;
+    gap: 12px
+}
+
+.swap {
+    display: none;
+    height: 48px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--f);
+    color: #fff;
+    font-size: 20px
+}
+
+.cities {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 4px 12px;
+    margin-top: 8px;
+    font-size: 12px;
+    font-weight: 600
+}
+
+.service {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 100%;
+    padding: 20px;
+    background: var(--k);
+    border-radius: 12px
+}
+
+.service h3 {
+    font-size: 20px;
+    line-height: 1.3;
+    margin-bottom: 10px
+}
+
+.service p {
+    color: #ccc;
+    line-height: 1.5;
+    margin-bottom: 18px
+}
+
+.service .btn-v {
+    margin-top: auto;
+    align-self: stretch
+}
+
+.badge-v {
+    display: table;
+    margin: 0 auto 20px;
+    padding: 9px 20px;
+    border-radius: 30px;
+    background: var(--o);
+    color: #000;
+    font-size: 20px
+}
+
+.car {
+    position: relative;
+    margin: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #222
+}
+
+.photo {
+    aspect-ratio: 358/270;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(.8)
+}
+
+.car figcaption {
+    position: absolute;
+    inset: 0 0 auto;
+    padding: 10px 8px;
+    background: var(--k);
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700
+}
+
+footer {
+    padding: 24px 5%;
+    text-align: center;
+    color: #ccc;
+    line-height: 1.7;
+}
+
+footer .wrap {
+    --bs-gutter-x: 32px
+}
+
+footer h4 {
+    font-size: 14px;
+    line-height: 1.6
+}
+
+footer a {
+    display: block;
+    color: #ccc
+}
+
+@media(min-width:768px) {
+    .wrap {
+        padding-left: 32px;
+        padding-right: 32px
+    }
+
+    .head {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 32px
+    }
+
+    h1 {
+        order: 0;
+        width: auto;
+        flex: 1;
+        text-align: center;
+        font-size: 25px
+    }
+
+    nav {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 16px
+    }
+
+    nav a,
+    nav a:nth-child(n+4) {
+        grid-column: auto;
+        height: 40px
+    }
+
+    .panel form {
+        padding: 16px 24px 24px
+    }
+
+    .code {
+        max-width: 420px
+    }
+
+    .route {
+        grid-template-columns: 1fr 1fr 120px;
+        gap: 12px 40px;
+        align-items: start
+    }
+
+    .service .btn-v {
+        align-self: flex-start;
+        min-height: 44px
+    }
+
+    .photo {
+        aspect-ratio: 336/254
+    }
+
+    .car figcaption {
+        padding: 8px;
+        font-size: 17px
+    }
+}
+
+@media(min-width:1200px) {
+    .wrap {
+        padding-left: 96px;
+        padding-right: 96px
+    }
+
+    .head {
+        gap: 28px;
+        padding-top: 20px;
+        padding-bottom: 20px
+    }
+
+    h1 {
+        text-align: left;
+        font-size: 32px
+    }
+
+    .panel {
+        flex-direction: row
+    }
+
+    .track {
+        width: 396px;
+        flex: none;
+        border-bottom: 0;
+        border-right: 1px solid var(--line)
+    }
+
+    .calc {
+        flex: 1
+    }
+
+    .panel form {
+        padding: 28px
+    }
+
+    .route {
+        grid-template-columns: 1fr 48px 1fr 144px;
+        gap: 12px
+    }
+
+    .swap {
+        display: block
+    }
+
+    .service {
+        padding: 24px
+    }
+
+    .badge-v {
+        margin-left: 0
+    }
+
+    .photo {
+        aspect-ratio: 612/384
+    }
+
+    .car figcaption {
+        position: static;
+        padding: 14px 22px;
+        text-align: left
+    }
+}
+
+@media(min-width:768px) and (max-width:1199.98px) {
+    .panel .track {
+        display: grid;
+        grid-template-columns: minmax(0, 420px) 1fr;
+        column-gap: 24px;
+        border: 0;
+        padding-bottom: 0
+    }
+
+    .track h2 {
+        grid-column: 1/-1
+    }
+
+    .hint {
+        margin: 0;
+        align-self: center
+    }
+}
+
+footer .wrap.row {
+    --bs-gutter-x: 0;
+    margin-left: auto;
+    margin-right: auto
+}
+
+footer .wrap>div {
+    padding-right: 24px
+}
+
+.modal-css {
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: rgba(0, 0, 0, .78);
+}
+
+.modal-css:target {
+    display: flex;
+}
+
+.modal-box {
+    width: 100%;
+    max-width: 620px;
+    max-height: 85vh;
+    overflow: auto;
+    background: #1c1c1c;
+    border: 1px solid #555;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 10px 40px #000;
+}
+
+.modal-box h2 {
+    color: #ff8500;
+    margin: 0 0 16px;
+}
+
+.modal-box p,
+.modal-box li {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.modal-close {
+    display: inline-flex;
+    margin-top: 12px;
+    padding: 10px 18px;
+    background: #ff8500;
+    color: #000;
+    border-radius: 7px;
+    font-weight: 600;
+}

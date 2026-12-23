@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vector — доставка грузов</title>
+    <link rel="stylesheet" href="bootstrap-5.5.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="stele.css">
+</head>
+
+<body>
+    <header>
+        <div class="wrap head">
+            <a class="logo" href="#"><i></i>vector</a>
+            <h1>Vector доставит ваш груз вовремя</h1>
+            <a class="btn-v login" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">
+                Войти
+            </a>
+        </div>
+    </header>
+    <main class="wrap">
+        <nav><a href="./uslugi.html">Услуги</a><a href="./servisy.html">Сервисы</a><a
+                href="./geografiya.html">География</a><a href="./map.html">Карта услуг</a><a
+                href="./documents.html">Документы</a></nav>
+        <section class="panel">
+            <form class="track">
+                <h2>Отследить заказ</h2>
+                <div class="code"><input class="field" placeholder="Трек-код" aria-label="Трек-код"><button
+                        type="button" aria-label="Найти">⌕</button></div>
+                <a class="hint" href="#trackCodeModal" data-bs-toggle="modal">
+                    Где найти трек-код?
+                </a>
+            </form>
+            <form class="calc">
+                <h2>Рассчитать стоимость отправлений по России</h2>
+                <div class="route">
+                    <div class="from"><select class="field" aria-label="Откуда">
+                            <option selected disabled>Откуда</option>
+                            <option>Москва</option>
+                            <option>Санкт-Петербург</option>
+                            <option>Казань</option>
+                            <option>Екатеринбург</option>
+                        </select>
+
+                    </div><button type="button" class="swap" aria-label="Поменять местами">⇄</button>
+                    <div class="from"><select class="field" aria-label="Куда">
+                            <option selected disabled>Куда</option>
+                            <option>Москва</option>
+                            <option>Санкт-Петербург</option>
+                            <option>Казань</option>
+                            <option>Екатеринбург</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btn-v go" data-bs-toggle="modal" data-bs-target="#calcModal">
+                        Рассчитать
+                    </button>
+
+            </form>
+
+        </section>
+        <section class="row g-4 mb-4">
+            <div class="col-12 col-md-6 col-xl-3">
+                <article class="service">
+                    <h3>Доставка для интернет-магазинов</h3>
+                    <p>Самая выгодная доставка для ваших заказов среди услуг</p><a class="btn-v"
+                        href="#detail1">Подробнее</a>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-xl-3">
+                <article class="service">
+                    <h3>Доставка для маркетплейсов</h3>
+                    <p>Продавайте на Wildberries,Ozon,Yandex Market уже сегодня</p><a class="btn-v"
+                        href="#detail2">Подробнее</a>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-xl-3">
+                <article class="service">
+                    <h3>Доставка для малого бизнеса</h3>
+                    <p>Надежная и выгодная доставка любых грузов</p><a class="btn-v" href="#detail3">Подробнее</a>
+                </article>
+            </div>
+            <div class="col-12 col-md-6 col-xl-3">
+                <article class="service">
+                    <h3>Доставка для среднего бизнеса</h3>
+                    <p>Надежная доставка для Вашего бизнеса</p><a class="btn-v" href="#detail4">Подробнее</a>
+                </article>
+            </div>
+        </section>
+        <h2 class="badge-v">Транспорт на выбор</h2>
+        <section class="row g-3 g-xl-4">
+            <div class="col-12 col-md-6">
+                <figure class="car">
+                    <div class="photo" role="img" aria-label="Легковые автомобили"
+                        style="background-image:url(./img/легковая.jpg)"></div>
+                    <figcaption>Легковые автомобили</figcaption>
+                </figure>
+            </div>
+            <div class="col-12 col-md-6">
+                <figure class="car">
+                    <div class="photo" role="img" aria-label="Фургоны" style="background-image:url(./img/газель.jpg)">
+                    </div>
+                    <figcaption>Фургоны</figcaption>
+                </figure>
+            </div>
+            <div class="col-12 col-md-6">
+                <figure class="car">
+                    <div class="photo" role="img" aria-label="Большегрузы"
+                        style="background-image:url(./img/камаз.jpg)">
+                    </div>
+                    <figcaption>Большегрузы</figcaption>
+                </figure>
+            </div>
+            <div class="col-12 col-md-6">
+                <figure class="car">
+                    <div class="photo" role="img" aria-label="Фуры" style="background-image:url(./img/фура.jpg)"></div>
+                    <figcaption>Фуры</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <div class="modal fade" id="trackCodeModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content bg-dark text-white border-secondary">
+
+                    <div class="modal-header border-secondary">
+                        <h5 class="modal-title">Где найти трек-код?</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            aria-label="Закрыть"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <p>Трек-код необходим для отслеживания вашего груза.</p>
+
+                        <p><strong>Найти его можно:</strong></p>
+
+                        <ul>
+                            <li>В SMS-сообщении после оформления отправки.</li>
+                            <li>В письме на электронной почте с подтверждением отправки.</li>
+                        </ul>
+
+                        <p class="mb-0">
+                            Если вы не нашли трек-код, обратитесь в службу поддержки.
+                        </p>
+                    </div>
+
+                    <div class="modal-footer border-secondary">
+                        <button type="button" class="btn btn-warning" data-bs-dismiss="modal">
+                            Понятно
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+    </main>
+
+    <footer>
+        <div class="col-12 col-md">
+            <h4>Поддержка:</h4><a href="#">VectorRU@gmail.com</a><a href="#">+7929****316</a>
+        </div>
+        </div>
+    </footer>
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content bg-dark text-white">
+
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title" id="loginModalLabel">
+                        Регистрация
+                    </h5>
+
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <form>
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <label class="form-label">Имя</label>
+                                <input type="text" class="form-control bg-dark text-white border-secondary"
+                                    placeholder="Введите имя" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Фамилия</label>
+                                <input type="text" class="form-control bg-dark text-white border-secondary"
+                                    placeholder="Введите фамилию" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Номер телефона</label>
+                                <input type="tel" class="form-control bg-dark text-white border-secondary"
+                                    placeholder="+7 (999) 123-45-67" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Электронная почта</label>
+                                <input type="email" class="form-control bg-dark text-white border-secondary"
+                                    placeholder="example@mail.ru" required>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Пароль</label>
+                                <input type="password" class="form-control bg-dark text-white border-secondary"
+                                    placeholder="Придумайте пароль" minlength="8" required>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Пол</label>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="gender" id="male" required>
+                                    <label class="form-check-label" for="male">
+                                        Мужчина
+                                    </label>
+                                </div>
+
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="gender" id="female">
+                                    <label class="form-check-label" for="female">
+                                        Женщина
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="button" class="btn-v go" data-bs-toggle="modal"
+                                    data-bs-target="#calculateModal">
+                                    Войти
+                                </button>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal fade" id="calcModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark text-white border border-warning rounded-4">
+
+                <div class="modal-header border-secondary">
+                    <h4 class="modal-title fw-bold text-warning">
+                        Предварительный расчет
+                    </h4>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="border border-secondary rounded-3 p-3 mb-3">
+                        <small class="text-secondary">Приблизительная стоимость</small>
+                        <h2 class="text-warning fw-bold mt-2">от 5 500 ₽</h2>
+                    </div>
+
+                    <div class="border border-secondary rounded-3 p-3">
+                        <small class="text-secondary">Ориентировочная дата доставки</small>
+                        <h5 class="mt-2 mb-0">1 января 2027 г.</h5>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer border-secondary">
+                    <button class="btn btn-warning w-100 fw-bold" data-bs-dismiss="modal">
+                        Понятно
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Модальное окно 1 -->
+    <div id="detail1" class="modal-css">
+        <div class="modal-box">
+            <h2>Доставка для интернет-магазинов</h2>
+            <p>Vector помогает организовать доставку заказов интернет-магазинов. Можно подготовить отправления, передать
+                их для перевозки и организовать доставку получателям.</p>
+            <ul>
+                <li>Приём и подготовка отправлений.</li>
+                <li>Перевозка заказов до получателя.</li>
+                <li>Возможность организовать доставку нескольких заказов.</li>
+            </ul>
+            <p>Сроки и стоимость зависят от маршрута, габаритов и характеристик груза.</p>
+            <a href="#" class="modal-close">Закрыть</a>
+        </div>
+    </div>
+
+    <!-- Модальное окно 2 -->
+    <div id="detail2" class="modal-css">
+        <div class="modal-box">
+            <h2>Доставка для маркетплейсов</h2>
+            <p>Услуга предназначена для продавцов, которым требуется доставка товаров на склады и пункты приёма
+                маркетплейсов.</p>
+            <ul>
+                <li>Организация перевозки партий товаров.</li>
+                <li>Подбор подходящего транспорта.</li>
+                <li>Согласование направления и условий доставки.</li>
+            </ul>
+            <p>Требования к упаковке, маркировке и приёмке необходимо заранее уточнять у выбранной площадки.</p>
+            <a href="#" class="modal-close">Закрыть</a>
+        </div>
+    </div>
+
+    <!-- Модальное окно 3 -->
+    <div id="detail3" class="modal-css">
+        <div class="modal-box">
+            <h2>Доставка для малого бизнеса</h2>
+            <p>Решение для малого бизнеса, которому нужна доставка товаров, материалов или оборудования.</p>
+            <ul>
+                <li>Перевозка небольших и средних партий.</li>
+                <li>Подбор транспорта под объём груза.</li>
+                <li>Согласование удобного маршрута.</li>
+            </ul>
+            <p>Стоимость рассчитывается с учётом расстояния, веса, объёма и особенностей отправления.</p>
+            <a href="#" class="modal-close">Закрыть</a>
+        </div>
+    </div>
+
+    <!-- Модальное окно 4 -->
+    <div id="detail4" class="modal-css">
+        <div class="modal-box">
+            <h2>Доставка для среднего бизнеса</h2>
+            <p>Vector может организовать перевозки для компаний со стабильным потоком отправлений или отдельными
+                крупными заказами.</p>
+            <ul>
+                <li>Планирование маршрутов.</li>
+                <li>Подбор транспорта.</li>
+                <li>Согласование графика отправок и получения.</li>
+            </ul>
+            <p>Условия сотрудничества и стоимость согласовываются индивидуально.</p>
+            <a href="#" class="modal-close">Закрыть</a>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="bootstrap-5.5.2-dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

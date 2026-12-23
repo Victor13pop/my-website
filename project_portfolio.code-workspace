@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../project_portfolio"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "project_bootstrap 5"
+	}
+}

@@ -1,0 +1,189 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #404040;
+  color: #fff;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 15px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header,
+footer {
+  background: #000;
+}
+
+.head {
+  max-width: 1440px;
+  margin: auto;
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.logo i {
+  width: 50px;
+  height: 40px;
+  background: #ff8500;
+  clip-path: polygon(50% 0, 100% 100%, 50% 72%, 0 100%);
+}
+
+.head h1 {
+  flex: 1;
+  text-align: center;
+  font-size: 28px;
+  color: #ffe0e0;
+  margin: 0;
+}
+
+.btn-v {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 45px;
+  padding: 0 23px;
+  border-radius: 8px;
+  background: #ff8500;
+  color: #000;
+  font-weight: 600;
+  transition: .2s;
+}
+
+.btn-v:hover {
+  background: #ffa033;
+  color: #000;
+}
+
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 38px auto 45px;
+}
+
+.intro {
+  margin-bottom: 26px;
+}
+
+.intro h2 {
+  font-size: 24px;
+  margin: 0 0 10px;
+}
+
+.intro p {
+  color: #ccc;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.map-card {
+  height: 100%;
+  padding: 24px;
+  background: #000;
+  border-radius: 12px;
+}
+
+.map-card h2 {
+  color: #ff8500;
+  font-size: 22px;
+  margin: 0 0 12px;
+}
+
+.map-card p,
+.map-card li {
+  color: #ddd;
+  line-height: 1.7;
+}
+
+.map-card ul {
+  padding-left: 20px;
+  margin: 12px 0 0;
+}
+
+.map-photo {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 16px;
+  background: #222;
+}
+
+footer {
+  padding: 24px 5%;
+  text-align: center;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+footer strong {
+  display: block;
+  color: #ff8500;
+  margin-bottom: 8px;
+}
+
+footer p {
+  margin: 3px 0;
+}
+
+@media (max-width: 768px) {
+  main {
+    width: 92%;
+    margin: 30px auto;
+  }
+
+  .head {
+    padding: 14px 4%;
+    gap: 10px;
+  }
+
+  .head h1 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 480px) {
+  .head {
+    flex-wrap: wrap;
+  }
+
+  .head h1 {
+    order: 3;
+    flex-basis: 100%;
+    text-align: left;
+    font-size: 20px;
+  }
+
+  .btn-v {
+    min-height: 39px;
+    padding: 0 13px;
+    font-size: 13px;
+  }
+
+  .map-card {
+    padding: 19px 16px;
+  }
+
+  .map-photo {
+    height: 190px;
+  }
+}
